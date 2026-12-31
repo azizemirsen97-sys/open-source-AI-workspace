@@ -1,8 +1,10 @@
 # Open Source AI Workspace
 
-I loved the idea behind [Ramp Glass](https://glass.ramp.com/news/table-stakes-for-proactive-agents). I couldn’t get access, so I started building my own take on it in the open. It’s a multiplayer AI workspace where everyone on the team gets a personal Chief of Staff.
+This project was inspired by [Ramp Glass](https://glass.ramp.com/news/table-stakes-for-proactive-agents). After being unable to access the platform, I decided to build an open-source alternative that anyone could deploy, customize, and extend.
 
-The part I want most is **a proactive Chief of Staff that holds me accountable**. I’ll promise something in a meeting, get the missing detail in Slack, and owe someone an email by Friday. I want my Chief to connect those dots without waiting for me to ask.
+At its core is a **proactive AI Chief of Staff designed to keep each user accountable.** With permission-based access to Slack, email, and meeting notes, it will track commitments, identify outstanding responsibilities, anticipate upcoming work, and follow up before deadlines are missed.
+
+The goal is to give every individual the operational support of a dedicated Chief of Staff.
 
 ## What that could look like
 
