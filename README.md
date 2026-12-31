@@ -2,8 +2,6 @@
 
 ![Demo showing a launch email for Maya and Slack feedback for Varun’s team prepared from one message and approved together](demo/workspace.gif)
 
-*Simulated workflow with fictional data. No messages are sent.*
-
 This project was inspired by [Ramp Glass](https://glass.ramp.com/news/table-stakes-for-proactive-agents). After being unable to access the platform, I decided to build an open-source alternative that anyone could deploy, customize, and extend.
 
 At its core is a **proactive AI Chief of Staff designed to keep each user accountable.** With permission-based access to Slack, email, and meeting notes, it will track commitments, identify outstanding responsibilities, anticipate upcoming work, and follow up before deadlines are missed.
