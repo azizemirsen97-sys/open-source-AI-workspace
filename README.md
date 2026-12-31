@@ -6,6 +6,14 @@ At its core is a **proactive AI Chief of Staff designed to keep each user accoun
 
 The goal is to give every individual the operational support of a dedicated Chief of Staff.
 
+## One message, two tasks
+
+Select tasks from Today to tag them in chat. Give each task its own instructions in one message, then review and edit the drafts before approving them together.
+
+![Demo showing a launch email for Maya and Slack feedback for Varun’s team prepared from one message and approved together](demo/workspace.gif)
+
+*Simulated workflow with fictional data. No messages are sent.*
+
 ## What that could look like
 
 > **Chief** · You told Maya in Wednesday’s meeting you’d email her the launch plan by noon today. Engineering just confirmed Tuesday in #launch. I checked your sent email and couldn’t find an update to Maya. I drafted one with the new date. Want to review it before your 11:30 call?
