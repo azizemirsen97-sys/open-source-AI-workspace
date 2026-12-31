@@ -1,12 +1,16 @@
 # Open Source AI Workspace
 
-A multiplayer AI workspace where every teammate has a personal Chief of Staff. Your Chief spots recurring work, prepares a draft, and asks for your input when a decision matters.
+I loved the idea behind [Ramp Glass](https://glass.ramp.com/news/table-stakes-for-proactive-agents). I couldn’t get access, so I started building my own take on it in the open. It’s a multiplayer AI workspace where everyone on the team gets a personal Chief of Staff.
 
-## What a Friday could look like
+The part I want most is **a proactive Chief of Staff that holds me accountable**. I’ll promise something in a meeting, get the missing detail in Slack, and owe someone an email by Friday. I want my Chief to connect those dots without waiting for me to ask.
 
-> **Chief** · You’ve written a launch update three Fridays in a row. I drafted this week’s from #launch and the issue tracker. Engineering says Tuesday, but Sales promised Monday. Which date should I use?
+## What that could look like
 
-You confirm the date and review the draft. Your Chief offers to turn the routine into a shared agent. Next week, anyone with access can mention **@LaunchBrief** in the channel and inspect how it prepared the update.
+> **Chief** · You told Maya in Wednesday’s meeting you’d email her the launch plan by noon today. Engineering just confirmed Tuesday in #launch. I checked your sent email and couldn’t find an update to Maya. I drafted one with the new date. Want to review it before your 11:30 call?
+
+With your permission, your Chief would follow the Slack threads, email, and meeting notes you share. It would check what you’ve already done, prepare the next step, and follow up while you still have time to act.
+
+If you write the same update every Friday, your Chief could offer to turn it into a shared agent. Anyone with access could then mention **@LaunchBrief** in the channel and inspect how it prepared the draft.
 
 ## Current progress
 
@@ -32,4 +36,4 @@ With explicit opt-in, users will be able to select ChatGPT or Claude exports and
 - [ ] Ship a resettable demo with a fictional team, no signup, and no personal data.
 - [ ] Publish the source and a self-hosting guide.
 
-Inspired by [Ramp Glass](https://glass.ramp.com/news/table-stakes-for-proactive-agents) and [Xirui Huang’s work on workflow discovery](https://www.xiruihuang.com/writing/conversations#project-two-workflow-mining-via-embedding-clustering). This is an independent project.
+Workflow discovery was inspired by [Xirui Huang’s work on workflow discovery](https://www.xiruihuang.com/writing/conversations#project-two-workflow-mining-via-embedding-clustering). This is an independent project.
